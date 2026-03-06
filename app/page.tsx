@@ -440,8 +440,8 @@ const CatSection = () => {
             </h2>
 
             <p className="text-[15px] leading-[22px] text-[#1D1C1D] mb-8">
-              Your pet's well-being is our top priority. With trusted professional care,
-              you can relax knowing they're in good hands.
+              Your pet&apos;s well-being is our top priority. With trusted professional care,
+              you can relax knowing they&apos;re in good hands.
             </p>
 
             <div className="flex gap-4">
